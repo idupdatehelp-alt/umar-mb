@@ -1,0 +1,109 @@
+{
+  "songs": [
+    {
+      "id": 1,
+      "title": "Mai Kyau",
+      "artist": "Umar MB",
+      "duration": "",
+      "audioUrl": "https://cdn.jsdelivr.net/gh/idupdatehelp-alt/umar-mb@main/MAI_KYAU.mp3"
+    },
+    {
+      "id": 2,
+      "title": "Ruwan Sama",
+      "artist": "Umar MB",
+      "duration": "",
+      "audioUrl": "https://cdn.jsdelivr.net/gh/idupdatehelp-alt/umar-mb@main/Ruwan_Sama.mp3"
+    },
+    {
+      "id": 3,
+      "title": "Soyayya Ta Farko (feat. Salisu S. Fulani)",
+      "artist": "Umar MB",
+      "duration": "",
+      "audioUrl": "https://cdn.jsdelivr.net/gh/idupdatehelp-alt/umar-mb@main/UMAR_MB_SOYAYYA_TA_FARKO_SALISU_S.FULANI.mp3"
+    },
+    {
+      "id": 4,
+      "title": "Dawo",
+      "artist": "Umar MB",
+      "duration": "",
+      "audioUrl": "https://cdn.jsdelivr.net/gh/idupdatehelp-alt/umar-mb@main/UMAR_MB__dawo.mp3"
+    },
+    {
+      "id": 5,
+      "title": "Ni Da Ke",
+      "artist": "Umar MB",
+      "duration": "",
+      "audioUrl": "https://cdn.jsdelivr.net/gh/idupdatehelp-alt/umar-mb@main/UMAR_MB__ni_da_ke.mp3"
+    },
+    {
+      "id": 6,
+      "title": "Kala Kala",
+      "artist": "Umar MB",
+      "duration": "",
+      "audioUrl": "https://cdn.jsdelivr.net/gh/idupdatehelp-alt/umar-mb@main/Umar_MB_Kala_kala.mp3"
+    },
+    {
+      "id": 7,
+      "title": "Yan Mata",
+      "artist": "Umar MB",
+      "duration": "",
+      "audioUrl": "https://cdn.jsdelivr.net/gh/idupdatehelp-alt/umar-mb@main/Yan_Mata_Umar_MB.mp3"
+    },
+    {
+      "id": 8,
+      "title": "Zara (feat. Adam A. Zango)",
+      "artist": "Umar MB",
+      "duration": "",
+      "audioUrl": "https://cdn.jsdelivr.net/gh/idupdatehelp-alt/umar-mb@main/Zara_feat_Adam_A.zango.mp3"
+    },
+    {
+      "id": 9,
+      "title": "Yane",
+      "artist": "Umar MB",
+      "duration": "",
+      "audioUrl": "https://cdn.jsdelivr.net/gh/idupdatehelp-alt/umar-mb@main/jmar_mb_Yane.mp3"
+    },
+    {
+      "id": 10,
+      "title": "Kyakkyawa",
+      "artist": "Umar MB",
+      "duration": "",
+      "audioUrl": "https://cdn.jsdelivr.net/gh/idupdatehelp-alt/umar-mb@main/kyakkyawa(128k).mp3"
+    },
+    {
+      "id": 11,
+      "title": "Ba Ni",
+      "artist": "Umar MB",
+      "duration": "",
+      "audioUrl": "https://cdn.jsdelivr.net/gh/idupdatehelp-alt/umar-mb@main/umar_MB_Ba_ni.mp3"
+    },
+    {
+      "id": 12,
+      "title": "Da Raina",
+      "artist": "Umar MB",
+      "duration": "",
+      "audioUrl": "https://cdn.jsdelivr.net/gh/idupdatehelp-alt/umar-mb@main/umar_MB_Da_raina.mp3"
+    },
+    {
+      "id": 13,
+      "title": "Fuska",
+      "artist": "Umar MB",
+      "duration": "",
+      "audioUrl": "https://cdn.jsdelivr.net/gh/idupdatehelp-alt/umar-mb@main/umar_MB_fuska.mp3"
+    },
+    {
+      "id": 14,
+      "title": "Me Na Miki",
+      "artist": "Umar MB",
+      "duration": "",
+      "audioUrl": "https://cdn.jsdelivr.net/gh/idupdatehelp-alt/umar-mb@main/umar_MB_me_na_miki.mp3"
+    },
+    {
+      "id": 15,
+      "title": "Numfashi",
+      "artist": "Umar MB",
+      "duration": "",
+      "audioUrl": "https://cdn.jsdelivr.net/gh/idupdatehelp-alt/umar-mb@main/umar_MB_numfashi.mp3"
+    }
+  ]
+}
